@@ -1,0 +1,7 @@
+actions:
+  - name: var-replace
+    description: "A simple variable replacement action"
+    path: "./basic/var-replace"
+  - name: static-var
+    description: "How to use static vars"
+    path: "./basic/static-var"

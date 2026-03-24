@@ -1,0 +1,22 @@
+metadata:
+  name: How to use static vars
+  description: Sometime you will a variable that is generated based on other variables. This is where static vars come in handy.
+vars:
+  prompt:
+    project_name:
+      type: string
+      description: The name of a fictional project
+      suggestions:
+        - Example
+        - MyProject
+      required: true
+    project_type:
+      type: select(string)
+      description: The type of the project
+      options: # The first option is always the default value
+        - Web
+        - Mobile
+        - Desktop
+      required: true
+  static:
+    project_filename: "{{ .project_name }}.{{ .project_type }}.proj" # only static values can reference other variables

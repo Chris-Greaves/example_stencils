@@ -1,0 +1,22 @@
+metadata:
+  name: Variable Replacement
+  description: A simple variable replacement
+vars:
+  prompt:
+    name:
+      type: string
+      description: A required string variable to replace in the template
+      suggestions:
+        - John Doe
+        - Jane Smith
+      required: true
+    description:
+      type: string
+      description: An optional string variable to replace in the template
+    enable_the_toggle:
+      type: select(string)
+      description: A way to configure boolean values in the template
+      options: # The first option is always the default value
+        - true
+        - false
+      required: true

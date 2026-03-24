@@ -1,0 +1,7 @@
+{
+    "name": "{{ .name }}",
+    "description": "{{ .description }}",
+    "toggle": {
+        "enabled": {{ .enable_the_toggle }}
+    }
+}
